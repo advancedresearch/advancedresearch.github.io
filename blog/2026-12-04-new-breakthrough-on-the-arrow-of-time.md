@@ -40,7 +40,7 @@ We get stuck in a local minima, which might obscure the questions we have.
 I do research in Path Semantics, which is a new sub-field of Semiotics that studies how people use symbols.
 In Linguistics, which is also a sub-field of Semiotics, people study languages and how people use them.
 Most linguistic constructs make use of symbols.
-However, in our current foundations of Computer Science, such as Lambda calculus, have no use of symbols.
+However, in our current foundations of Computer Science, such as Lambda calculus, have no use of symbols (only in a syntactical sense).
 
 In Lambda Calculus, which is Turing complete (meaning it can simulate any machine),
 there are two constructs:
@@ -50,25 +50,27 @@ there are two constructs:
 
 Pure Lambda Calculus does not have any symbols.
 
-For example, when we write `x` or `f`, these are not symbols, but unknowns.
+For example, when we write `x` or `f`, these are not symbols in a semantic sense, but unknowns.
 They represent some statement in the grammar of Lambda Calculus.
 
 In Path Semantics, when unknowns are statements in some grammar, we call it "Inside Theory".
+When a language has at least one symbol that does not refer to its theory, we call it "Outside Theory".
 
-However, in English, when we say "tree", it is a symbol which refers to a tree.
+Natural language is part of Outside Theory in Path Semantics.
+In English, when we say "tree", it is a symbol which refers to a tree.
 Different natural languages have different words for trees.
-Yet, what is common, is that they all use symbols.
+Yet, what is common, is that they all use symbols to refer to a tree.
 
-A symbol in Semiotics is a sign that you have to be part of some culture to understand.
-It means, somebody need to teach you how to use the sign, or you need to read about it somewhere.
+A symbol in Semiotics is a sign that you have to be part of some culture to understand it.
+Somebody needs to teach you how to use the sign, or you need to read about it somewhere.
 
 In most computers today, we use two symbols: 0 and 1.
-Everything that happens in a computer can be described as physicals states of bits,
-that take the values 0 or 1.
+Everything that happens in a binary computer can be described as physicals states of bits,
+that have the values 0 or 1.
 
 From an abstract perspective, there is no state of a bit between 0 and 1 in a binary computer.
 However, in a quantum computer, the state of a qubit can depend on global properties of a physical state.
-This means, a qubit can be in superposition of 0 and 1 and does not need to be described as either 0 or 1 in some moment of time.
+This means, a qubit can be in superposition of 0 and 1 and does not need to be described as either 0 or 1 in some particular moment of time.
 
 With other words: Symbols are very important in our language tools today.
 Yet, we lack foundations in Computer Science that can explain scientifically how we use symbols.
@@ -108,7 +110,7 @@ with what we mean when we say "this program never terminates".
 So, there are some ideas that are impossible to express in Path Semantics.
 Yet, there are some very closely related ideas, that are possible to express.
 It takes a lot of training to learn which ideas can or can not be expressed in Path Semantics.
-With experience, you build up an intuition for it, and create a kind of "Path Semanticist" avatar for yourself.
+With experience, you build up an intuition for it, and create a kind of "Path Semanticist"-avatar for yourself.
 It is like, you can look at things from a path semantical perspective,
 but at the same time, you can have different opinions as a person,
 because the path semantical perspective is limited.
@@ -132,8 +134,8 @@ that is so perfect, that you can think of both objects as having a history of be
 This idea is so strange, because in practice this never happens in macroscopic phenomena.
 It might happen in culture though.
 People use symbols in lots of strange ways, for example to make music in a band,
-they call themselves something and the rights to calling themselves that,
-can get quite complicated, because ex-members of the band can leave over time and restart the band.
+they call themselves something and the rights to calling themselves that name for the band,
+can get quite complicated, because ex-members of the band, who left it over time, can restart the band.
 
 Since people use symbols in so many complex and weird ways,
 we have to take these things seriously in Path Semantics.
@@ -143,7 +145,7 @@ However, as we learn more and more about the language tools we use in Path Seman
 this knowledge starts to become useful to address deeper questions in other fields, such as physics.
 
 The reason I think we have a new breakthrough on The Arrow of Time,
-is because, despite how simple it seems the idea that we have two symbols we can use to label two different objects,
+is because, despite how simple it seems the idea, that we have two symbols we can use to label two different objects,
 it is not provable from the current foundation in Path Semantics.
 
 This is not about the fact that we can not prove this idea from the current foundation,
@@ -156,20 +158,22 @@ So far, we know that symbolic indistinction is a form of propositional infinity,
 which I like to think of as an ineffable property.
 
 To be more precise, I believe that symbolic indistinction ought to be ineffable,
-in order to have a good Logical design of mathematical languages.
-Such designs are Platonic biased, but I tend to use clear language Platonic bias to shine light on what the Seshatic perspective can be.
+in order to have a good logical design of mathematical languages.
+Such designs are Platonic biased, but I tend to use clear Platonic language bias to shine light on what the Seshatic perspective can be.
 
 The most famous philosopher that was thinking along these lines, was Hegel,
-but I view his Dialectics in not the way later philosophers thought it worked.
+but I view his Dialectics in a different way from most philosophers.
+
 It turns out that Semiotics has a lot in common with Stoic Dialectics.
 I believe Stoicism is largely a theory about language and less about Cosmology.
 If you look close at Stoic Cosmology, then you will see they use linguistic arguments for the unification of the classic Greek elements.
 Dante used the same setup in his work *Paradisio*, but his teacher, Brunetto, misattributed it to Claudius Ptolemy and Aristotle.
+
 Hegel's philosophy can be thought of as an attempt to do some Semiotics.
 Therefore, when he talks about Dialectics, you can think about Semiotics instead.
 Even though, modern Semiotics is quite different from late 17th- and early 18th century philosophy.
 
-I believe that the insight of Stoic Dialects as closer to Semiotics than Cosmology,
+I believe that the insight of Stoic Dialects, as closer to Semiotics than Cosmology,
 is useful when relating Path Semantics, as the study of how people use symbols, to physics.
 The Time Interpretation of the core axiom of Path Semantics makes it clear that there is a connection to physics somehow,
 but it was not until recently that I started thinking more closely about proof theoretic properties in both domains.
@@ -188,7 +192,7 @@ due to the ambiguity of the analogue interpretation in how people use symbols, o
 there are two labels we can use for the two different objects, with some cloning process where there is just one original object.
 
 This builds on the principle that information can not be created nor destroyed.
-Since there is an ambiguity from a Logical perspective,
+Since there is an ambiguity from a logical perspective,
 the information about that event in the past must be encoded in some physical state somehow,
 but it can not be static, because I believe in that case it might be thought of as a provable property.
 
@@ -199,13 +203,13 @@ There are just proofs, from the theory, that such quantities can not be known at
 It seems to me, there might be something like a generalized form of Heisenberg uncertainty principle.
 
 I am not sure yet what this generalized Heisenberg uncertainty principle should be about.
-This is just an idea I am throwing out there, in case somebody with more knowledge got some new ideas.
+This is just an idea I am throwing out there, in case somebody with more knowledge than I got some new ideas.
 
 The details of why I think about Arrow of Time this way now,
 has to do with how the core axiom in Path Semantics allows one to reverse time,
 but when you do, it does not give you access to the same set of knowledge.
 
-In Path Semantics, when using the Time interpretation of the core axiom,
+In Path Semantics, when using the Time Interpretation of the core axiom,
 we say that path semantical qualities, which can be thought of the propositional states in space-time,
 are Platonic biased when they propagate forward in time.
 The dual is Seshatic biased, which is path semantical inqualities propagating backwards in time.
@@ -234,7 +238,7 @@ can be a helpful tool to start thinking about these ideas.
 The core axiom does not say how the two sets of knowledge are related in physical systems.
 However, since one set of knowledge is associated with forward time direction,
 and the other set of knowledge is associated with backward time direction,
-it is not natural to think about these two sets as "past" and "future".
+it is natural to think about these two sets as "past" and "future".
 Still, these two sets might not be separated by time!
 
 When you think about time, it is natural to think of a line, where the present is a point on the line.
@@ -306,7 +310,7 @@ However, maybe you can perform such experiments on anti-particles instead!
 Such experiments might not give you answers to the questions you have,
 but they might tell you something about the things you can not know physically.
 
-Knowledge about things what we can not know about our universe, might still be useful knowledge to have.
+Knowledge about things what we can not know, about our universe, might still be useful knowledge to have.
 
 The reason Entropy increases statistically, in the way I think about these things now,
 is because the ambiguity that prevents us from knowing these things from the past with absolute certainty,
