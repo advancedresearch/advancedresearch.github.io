@@ -40,7 +40,7 @@ We get stuck in a local minima, which might obscure the questions we have.
 I do research in Path Semantics, which is a new sub-field of Semiotics that studies how people use symbols.
 In Linguistics, which is also a sub-field of Semiotics, people study languages and how people use them.
 Most linguistic constructs make use of symbols.
-However, in our current foundations of Computer Science, such as Lambda calculus, have no use of symbols (only in a syntactical sense).
+However, in our current foundations of Computer Science, such as Lambda Calculus, have no use of symbols (only in a syntactical sense).
 
 In Lambda Calculus, which is Turing complete (meaning it can simulate any machine),
 there are two constructs:
@@ -270,7 +270,7 @@ Yet, later on, as counter-intuitive it might seem, according to Path Semantics w
 
 The reason is that if we measure something later on, we must be able to distinguish between at least two objects.
 
-The difference between two object, is a prior assumption we have to make, in order to even make sense of a single bit of information.
+The difference between two objects, is a prior assumption we have to make, in order to even make sense of a single bit of information.
 
 There is no doubt that we detect a difference between two objects, no matter what kind of experiment we do,
 or what kind of measurement we perform.
