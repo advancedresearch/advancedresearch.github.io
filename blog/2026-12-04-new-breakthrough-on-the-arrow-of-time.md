@@ -218,7 +218,7 @@ In physics, one can think about an anti-electron as an electron that moves backw
 
 Or, you can think about an electron as an anti-electron that moves forward in time.
 
-If you think about electrons as emergent, then there is some more fundamental objects, that give rise to this emergence.
+If you think about electrons as emergent, then there are some more fundamental objects, that give rise to this emergence.
 
 These more fundamental objects, that give rise to the emergence of electrons,
 have some symmetry, such that in forward direction of time, you get electrons,
